@@ -1,0 +1,17 @@
+/* Optional custom styling */
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 30px;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+article {
+    padding: 20px;
+}

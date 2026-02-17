@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smog Alert - Lahore</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <!-- Top Status Bar (Semantic: header) -->
+    <header class="alert bg-danger text-white text-center mb-4">
+        <h1>Lahore AQI: 420</h1>
+        <p class="fs-4">Status: Hazardous (Danger)</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Middle Section: Info Cards -->
+        <section class="row text-center mb-4">
+
+            <div class="col-md-4 mb-3">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Mask Required?</h5>
+                        <p class="card-text text-danger fw-bold">YES</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">School Open?</h5>
+                        <p class="card-text text-danger fw-bold">NO</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Visibility Level</h5>
+                        <p class="card-text text-warning fw-bold">Very Low</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Bottom Section: Health Advice (Semantic: article) -->
+        <article class="alert alert-warning shadow">
+            <h2>Health Advice</h2>
+            <ul>
+                <li>Avoid outdoor activities.</li>
+                <li>Wear N95 mask if going outside.</li>
+                <li>Keep windows closed.</li>
+                <li>Drink plenty of water.</li>
+                <li>Use air purifiers indoors if available.</li>
+            </ul>
+        </article>
+
+    </main>
+
+</body>
+</html>
